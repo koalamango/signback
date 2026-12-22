@@ -1,0 +1,30 @@
+# Copy this file to config/robot.toml and fill in your USB ports and calibrated offsets.
+
+[right_arm]
+port = "/dev/tty.usbmodemXXXXXXXX"
+baudrate = 1000000
+joint_ids = [1, 2, 3, 4, 5]
+# Tested limit on ID 4 (wrist_flex) with AmazingHand: 75 deg max; keep within 65 deg (~740 ticks)
+wrist_flex_safe_deg = 65
+
+[right_hand]
+port = "/dev/tty.usbmodemXXXXXXXX"
+baudrate = 1000000
+side = "right"
+servo_ids = [1, 2, 3, 4, 5, 6, 7, 8]
+# Calibrated MiddlePos (deg) for IDs 1..8
+middle_pos_deg = [0, 0, 0, 0, 0, 0, 0, 0]
+
+[left_arm]
+port = "/dev/tty.usbmodemXXXXXXXX"
+baudrate = 1000000
+joint_ids = [1, 2, 3, 4, 5]
+
+[left_hand]
+port = "/dev/tty.usbmodemXXXXXXXX"
+baudrate = 1000000
+side = "left"
+# Matches assets/Both_Hands-IDs.jpg: Index (15,16), Middle (13,14), Ring (11,12), Thumb (17,18)
+servo_ids = [15, 16, 13, 14, 11, 12, 17, 18]
+# Calibrated MiddlePos (deg) for IDs [15, 16, 13, 14, 11, 12, 17, 18]
+middle_pos_deg = [0, 0, 0, 0, 0, 0, 0, 0]
