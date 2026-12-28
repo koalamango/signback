@@ -226,7 +226,7 @@ __marimo__/
 __init__.py
 
 # Local docs
-doc/
+_local/
 .DS_Store
 
 # Local hardware config
